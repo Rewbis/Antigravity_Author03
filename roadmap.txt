@@ -1,0 +1,24 @@
+# Antigravity AuthorBot 03 - Development Roadmap
+
+## Phase 1: Core Intelligence (Immediate Next Steps)
+- [ ] **LLM Integration**: Replaces mock outputs in `StoryWriterAgent` with actual LLM calls to generate valid JSON `CharacterProfile` objects.
+- [ ] **Rich Choice Parsing**: Implement robust parsing to ensure Character choices align with their deep psychological profile (fears, ambitions).
+- [ ] **Dungeon Master Logic**: Refine `StoryMasterAgent` prompts to strictly enforce world rules and fair conflict resolution.
+
+## Phase 2: Interactive Workflow
+- [ ] **Notebook Interaction Loop**: Implement a `while` loop in `Orchestrator.ipynb` that allows the User to continuously drive scenes without restarting cells.
+- [ ] **User Co-Author Mode**: Allow the User to manually override Character actions or StoryMaster rulings on the fly.
+
+## Phase 3: World System Enhancements
+- [ ] **Advanced World Bible**: 
+    - [ ] Add `inventory` tracking for characters/locations.
+    - [ ] Add `relationship_matrix` to track how characters feel about each other (0-100 scales).
+- [ ] **Persistence**: Ensure World Bible saves strictly preserve state across restarts (already basic implementation, needs hardening).
+
+## Phase 4: Visualization & Research
+- [ ] **Timeline Visualization**: Generate a visual timeline (HTML/Mermaid) from the `WorldBible` event log. Show locations as columns, events as rows, characters and important items move between them, with arrows showing direction of movement annotated with time.
+- [ ] **Research Agent Integration**: Actively use `TavilySearch` to answer "World Questions" (e.g., "What is the street food like in 2077 Kyoto?") during generating scenes.
+
+## Phase 5: Draft Generation
+- [ ] **Prose Polishing**: `ChroniclerAgent` should accept specific style guides (from AuthorBot_02) to format the final text.
+- [ ] **Export**: Tools to compile scenes into a `docx` or `pdf` manuscript.
